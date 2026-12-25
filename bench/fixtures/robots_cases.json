@@ -1,0 +1,22 @@
+[
+  {"id": "01_allow_all", "robots_txt": "User-agent: *\nAllow: /\n", "expected_search_blocked": [], "expected_training_blocked": []},
+  {"id": "02_block_gptbot_allow_searchbot", "robots_txt": "User-agent: GPTBot\nDisallow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n", "expected_search_blocked": [], "expected_training_blocked": ["GPTBot"]},
+  {"id": "03_block_oai_searchbot", "robots_txt": "User-agent: OAI-SearchBot\nDisallow: /\n", "expected_search_blocked": ["OAI-SearchBot"], "expected_training_blocked": []},
+  {"id": "04_block_perplexitybot", "robots_txt": "User-agent: PerplexityBot\nDisallow: /\n", "expected_search_blocked": ["PerplexityBot"], "expected_training_blocked": []},
+  {"id": "05_block_claude_searchbot_only", "robots_txt": "User-agent: Claude-SearchBot\nDisallow: /\n\nUser-agent: ClaudeBot\nAllow: /\n", "expected_search_blocked": ["Claude-SearchBot"], "expected_training_blocked": []},
+  {"id": "06_block_claudebot_training_only", "robots_txt": "User-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Claude-SearchBot\nAllow: /\n", "expected_search_blocked": [], "expected_training_blocked": ["ClaudeBot"]},
+  {"id": "07_block_google_extended_only", "robots_txt": "User-agent: Google-Extended\nDisallow: /\n\nUser-agent: *\nAllow: /\n", "expected_search_blocked": [], "expected_training_blocked": ["Google-Extended"]},
+  {"id": "08_block_all_training_keep_search", "robots_txt": "User-agent: GPTBot\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nUser-agent: Claude-SearchBot\nAllow: /\n", "expected_search_blocked": [], "expected_training_blocked": ["GPTBot", "ClaudeBot", "Google-Extended"]},
+  {"id": "09_block_all_wildcard", "robots_txt": "User-agent: *\nDisallow: /\n", "expected_search_blocked": ["OAI-SearchBot", "PerplexityBot", "Claude-SearchBot"], "expected_training_blocked": ["GPTBot", "ClaudeBot", "Google-Extended"]},
+  {"id": "10_wildcard_block_override_search", "robots_txt": "User-agent: *\nDisallow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n", "expected_search_blocked": ["PerplexityBot", "Claude-SearchBot"], "expected_training_blocked": ["GPTBot", "ClaudeBot", "Google-Extended"]},
+  {"id": "11_empty_disallow_allows_all", "robots_txt": "User-agent: OAI-SearchBot\nDisallow:\n", "expected_search_blocked": [], "expected_training_blocked": []},
+  {"id": "12_subpath_disallow_keeps_root", "robots_txt": "User-agent: OAI-SearchBot\nDisallow: /admin/\n", "expected_search_blocked": [], "expected_training_blocked": []},
+  {"id": "13_block_search_and_training_mixed", "robots_txt": "User-agent: OAI-SearchBot\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: PerplexityBot\nAllow: /\n", "expected_search_blocked": ["OAI-SearchBot"], "expected_training_blocked": ["GPTBot"]},
+  {"id": "14_comments_and_crawl_delay", "robots_txt": "# AI policy\nUser-agent: PerplexityBot\nCrawl-delay: 2\nDisallow: /private/\n", "expected_search_blocked": [], "expected_training_blocked": []},
+  {"id": "15_case_insensitive_ua", "robots_txt": "user-agent: oai-searchbot\ndisallow: /\n", "expected_search_blocked": ["OAI-SearchBot"], "expected_training_blocked": []},
+  {"id": "16_grouped_training_uas", "robots_txt": "User-agent: GPTBot\nUser-agent: Google-Extended\nDisallow: /\n", "expected_search_blocked": [], "expected_training_blocked": ["GPTBot", "Google-Extended"]},
+  {"id": "17_grouped_search_uas", "robots_txt": "User-agent: OAI-SearchBot\nUser-agent: PerplexityBot\nDisallow: /\n", "expected_search_blocked": ["OAI-SearchBot", "PerplexityBot"], "expected_training_blocked": []},
+  {"id": "18_allow_root_plus_disallow_checkout", "robots_txt": "User-agent: *\nAllow: /\nDisallow: /checkout/\nDisallow: /cart/\n", "expected_search_blocked": [], "expected_training_blocked": []},
+  {"id": "19_claude_block_both", "robots_txt": "User-agent: ClaudeBot\nUser-agent: Claude-SearchBot\nDisallow: /\n", "expected_search_blocked": ["Claude-SearchBot"], "expected_training_blocked": ["ClaudeBot"]},
+  {"id": "20_all_explicitly_allowed_with_sitemap", "robots_txt": "User-agent: *\nAllow: /\nUser-agent: GPTBot\nAllow: /\nUser-agent: OAI-SearchBot\nAllow: /\nSitemap: https://example.com/sitemap.xml\n", "expected_search_blocked": [], "expected_training_blocked": []}
+]

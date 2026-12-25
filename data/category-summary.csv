@@ -1,0 +1,8 @@
+cohort,total_audited,reachable_http_200,mean_score,entity_schema_pct,llms_txt_pct,search_bots_blocked_pct
+agency,55,37,95.5,81.1,59.5,0.0
+ai,93,78,95.2,75.6,67.9,0.0
+competitors,22,19,93.6,73.7,68.4,0.0
+ecommerce,139,109,92.2,69.7,75.2,0.0
+global_web,9799,4108,83.7,44.2,18.8,6.4
+indie_saas,78,72,93.2,68.1,66.7,0.0
+saas,158,150,92.7,67.3,74.7,0.0

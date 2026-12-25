@@ -1,0 +1,101 @@
+domain,name,cohort,status,http_status,overall_score,grade,has_entity_schema,has_llms_txt,search_bots_blocked,training_bots_blocked,top_finding_codes,audited_at
+tryprofound.com,Profound,competitors,ok,200,100,A,True,False,,,LLMS_TXT_MISSING,2026-12-15T00:09:56Z
+peec.ai,Peec AI,competitors,ok,200,100,A,True,True,,,,2026-12-15T00:09:54Z
+otterly.ai,Otterly.AI,competitors,ok,200,100,A,True,True,,,,2026-12-15T00:09:57Z
+semrush.com,Semrush,competitors,ok,200,100,A,True,True,,,,2026-12-15T00:09:57Z
+ahrefs.com,Ahrefs,competitors,ok,200,100,A,True,False,,,LLMS_TXT_MISSING,2026-12-15T00:09:55Z
+scrunchai.com,Scrunch AI,competitors,ok,200,78,C,False,True,,,MISSING_ENTITY_SCHEMA|MISSING_CANONICAL,2026-12-15T00:09:57Z
+athenahq.ai,AthenaHQ,competitors,ok,200,82,B,False,True,,,MISSING_ENTITY_SCHEMA,2026-12-15T00:09:57Z
+surferseo.com,Surfer SEO,competitors,ok,200,100,A,True,True,,,,2026-12-15T00:09:58Z
+clearscope.io,Clearscope,competitors,ok,200,78,C,False,False,,,MISSING_ENTITY_SCHEMA|MISSING_CANONICAL|LLMS_TXT_MISSING,2026-12-15T00:09:59Z
+moz.com,Moz,competitors,ok,200,100,A,True,False,,,LLMS_TXT_MISSING,2026-12-15T00:10:01Z
+screamingfrog.co.uk,Screaming Frog,competitors,blocked_waf,403,,,False,False,,,,2026-12-15T00:09:59Z
+conductor.com,Conductor,competitors,ok,200,100,A,True,True,,,,2026-12-15T00:10:01Z
+brightedge.com,BrightEdge,competitors,ok,200,98,A,True,True,,,MISSING_OPENGRAPH,2026-12-15T00:10:03Z
+writesonic.com,Writesonic,competitors,ok,200,100,A,True,True,,,,2026-12-15T00:10:02Z
+rankscale.ai,Rankscale,competitors,ok,200,100,A,True,True,,,,2026-12-15T00:10:02Z
+promptwatch.com,Promptwatch,competitors,ok,200,100,A,True,True,,,,2026-12-15T00:10:03Z
+goodie.ai,Goodie AI,competitors,ok,200,100,A,True,False,,,LLMS_TXT_MISSING,2026-12-15T00:10:05Z
+daydream.ai,Daydream,competitors,ok,200,100,A,True,True,,,,2026-12-15T00:10:03Z
+fray.ai,Fray,competitors,ok,200,61,D,False,True,,,MISSING_ENTITY_SCHEMA|MISSING_TITLE|MISSING_META_DESCRIPTION|MISSING_OPENGRAPH|MISSING_HTML_LANG,2026-12-15T00:10:04Z
+mangools.com,Mangools,competitors,timeout,,,,False,False,,,,2026-12-15T00:10:51Z
+seobility.net,Seobility,competitors,blocked_waf,403,,,False,False,,,,2026-12-15T00:10:04Z
+seranking.com,SE Ranking,competitors,ok,200,82,B,False,False,,,MISSING_ENTITY_SCHEMA|LLMS_TXT_MISSING,2026-12-15T00:10:05Z
+stripe.com,Stripe,saas,ok,200,100,A,True,True,,,,2026-12-15T00:07:06Z
+linear.app,Linear,saas,ok,200,82,B,False,True,,,MISSING_ENTITY_SCHEMA,2026-12-15T00:07:06Z
+vercel.com,Vercel,saas,ok,200,100,A,True,True,,,,2026-12-15T00:07:05Z
+supabase.com,Supabase,saas,ok,200,100,A,True,True,,,,2026-12-15T00:07:09Z
+github.com,GitHub,saas,ok,200,82,B,False,True,,,MISSING_ENTITY_SCHEMA,2026-12-15T00:07:05Z
+posthog.com,PostHog,saas,ok,200,70,C,False,True,,,MISSING_ENTITY_SCHEMA|MISSING_TITLE|MISSING_CANONICAL,2026-12-15T00:07:09Z
+databricks.com,Databricks,saas,ok,200,70,C,False,True,,,MISSING_ENTITY_SCHEMA|MISSING_TITLE|MISSING_CANONICAL,2026-12-15T00:07:32Z
+miro.com,Miro,saas,ok,200,82,B,False,False,,,MISSING_ENTITY_SCHEMA|LLMS_TXT_MISSING,2026-12-15T00:07:15Z
+framer.com,Framer,saas,ok,200,82,B,False,True,,,MISSING_ENTITY_SCHEMA,2026-12-15T00:07:18Z
+airtable.com,Airtable,saas,ok,200,82,B,False,False,,,MISSING_ENTITY_SCHEMA|LLMS_TXT_MISSING,2026-12-15T00:07:20Z
+clickup.com,ClickUp,saas,ok,200,82,B,False,True,,,MISSING_ENTITY_SCHEMA,2026-12-15T00:07:46Z
+coda.io,Coda,saas,ok,200,82,B,False,False,,,MISSING_ENTITY_SCHEMA|LLMS_TXT_MISSING,2026-12-15T00:07:47Z
+elastic.co,Elastic,saas,ok,200,82,B,False,True,,,MISSING_ENTITY_SCHEMA,2026-12-15T00:07:31Z
+dbt.com,dbt Labs,saas,ok,200,82,B,False,True,,,MISSING_ENTITY_SCHEMA,2026-12-15T00:07:41Z
+fivetran.com,Fivetran,saas,ok,200,82,B,False,True,,,MISSING_ENTITY_SCHEMA,2026-12-15T00:07:32Z
+vimeo.com,Vimeo,saas,ok,200,36,F,False,False,,GPTBot|ClaudeBot|anthropic-ai|Google-Extended,META_NOINDEX|MISSING_ENTITY_SCHEMA|MISSING_META_DESCRIPTION|MISSING_OPENGRAPH|MISSING_CANONICAL,2026-12-15T00:07:50Z
+openai.com,OpenAI,ai,ok,200,82,B,False,False,,,MISSING_ENTITY_SCHEMA|LLMS_TXT_MISSING,2026-12-15T00:08:22Z
+anthropic.com,Anthropic,ai,ok,200,100,A,True,False,,,LLMS_TXT_MISSING,2026-12-15T00:08:20Z
+perplexity.ai,Perplexity,ai,ok,200,82,B,False,False,,,MISSING_ENTITY_SCHEMA|LLMS_TXT_MISSING,2026-12-15T00:08:20Z
+cursor.com,Cursor,ai,ok,200,100,A,True,True,,,,2026-12-15T00:08:22Z
+huggingface.co,Hugging Face,ai,ok,200,82,B,False,False,,,MISSING_ENTITY_SCHEMA|LLMS_TXT_MISSING,2026-12-15T00:08:22Z
+cloudflare.com,Cloudflare,saas,ok,200,100,A,True,True,,,,2026-12-15T00:07:05Z
+figma.com,Figma,saas,ok,200,100,A,True,False,,GPTBot|ClaudeBot|Google-Extended,LLMS_TXT_MISSING,2026-12-15T00:07:12Z
+notion.so,Notion,saas,ok,200,100,A,True,True,,,,2026-12-15T00:07:06Z
+shopify.com,Shopify,global_web,ok,200,82,B,False,True,,,MISSING_ENTITY_SCHEMA,2026-12-15T08:04:39Z
+webflow.com,Webflow,saas,ok,200,100,A,True,True,,,,2026-12-15T00:07:17Z
+hubspot.com,HubSpot,saas,ok,200,100,A,True,True,,,,2026-12-15T00:07:38Z
+salesforce.com,Salesforce,global_web,ok,200,100,A,True,True,,,,2026-12-15T09:02:16Z
+asana.com,Asana,saas,ok,200,100,A,True,True,,,,2026-12-15T00:07:46Z
+slack.com,Slack,global_web,ok,200,82,B,False,True,,,MISSING_ENTITY_SCHEMA,2026-12-15T09:02:10Z
+zoom.us,Zoom,global_web,ok,200,100,A,True,False,,,LLMS_TXT_MISSING,2026-12-15T08:03:58Z
+datadoghq.com,Datadog,saas,ok,200,100,A,True,True,,,,2026-12-15T00:07:11Z
+sentry.io,Sentry,saas,ok,200,100,A,True,True,,,,2026-12-15T00:07:12Z
+resend.com,Resend,saas,ok,200,100,A,True,True,,,,2026-12-15T00:07:11Z
+clerk.com,Clerk,saas,ok,200,100,A,True,True,,,,2026-12-15T00:07:10Z
+neon.tech,Neon,saas,ok,200,100,A,True,True,,,,2026-12-15T00:07:15Z
+planetscale.com,PlanetScale,saas,ok,200,100,A,True,True,,,,2026-12-15T00:07:19Z
+railway.app,Railway,global_web,ok,200,100,A,True,True,,,,2026-12-15T09:26:43Z
+render.com,Render,saas,ok,200,100,A,True,True,,,,2026-12-15T00:07:16Z
+fly.io,Fly.io,saas,ok,200,100,A,True,True,,,,2026-12-15T00:07:13Z
+netlify.com,Netlify,saas,ok,200,100,A,True,True,,,,2026-12-15T00:07:20Z
+intercom.com,Intercom,saas,ok,200,100,A,True,True,,,,2026-12-15T00:07:38Z
+zendesk.com,Zendesk,saas,ok,200,100,A,True,True,,,,2026-12-15T00:07:39Z
+mailchimp.com,Mailchimp,saas,ok,200,100,A,True,True,,,,2026-12-15T00:08:05Z
+klaviyo.com,Klaviyo,saas,ok,200,98,A,True,True,,,MISSING_OPENGRAPH,2026-12-15T00:08:08Z
+twilio.com,Twilio,global_web,ok,200,100,A,True,True,,,,2026-12-15T09:15:05Z
+algolia.com,Algolia,saas,blocked_waf,403,,,False,False,,,,2026-12-15T00:07:51Z
+auth0.com,Auth0,saas,ok,200,100,A,True,True,,,,2026-12-15T00:07:55Z
+okta.com,Okta,global_web,ok,200,100,A,True,True,,,,2026-12-15T09:02:32Z
+mongodb.com,MongoDB,saas,ok,200,100,A,True,True,,,,2026-12-15T00:07:28Z
+redis.io,Redis,saas,ok,200,100,A,True,True,,,,2026-12-15T00:07:28Z
+betterstack.com,Better Stack,saas,ok,200,82,B,False,True,,,MISSING_ENTITY_SCHEMA,2026-12-15T00:07:23Z
+slite.com,Slite,saas,ok,200,82,B,False,False,,,MISSING_ENTITY_SCHEMA|LLMS_TXT_MISSING,2026-12-15T00:07:48Z
+loom.com,Loom,saas,ok,200,100,A,True,True,,GPTBot,,2026-12-15T00:07:15Z
+cal.com,Cal.com,saas,ok,200,100,A,True,True,,,,2026-12-15T00:07:21Z
+dub.co,Dub,saas,ok,200,96,A,True,True,,,MISSING_CANONICAL,2026-12-15T00:07:19Z
+plausible.io,Plausible Analytics,indie_saas,ok,200,100,A,True,True,,,,2026-12-15T00:10:33Z
+fathom.com,Fathom Analytics,indie_saas,ok,200,100,A,True,True,,,,2026-12-15T00:10:35Z
+raycast.com,Raycast,saas,ok,200,100,A,True,True,,,,2026-12-15T00:07:18Z
+warp.dev,Warp,indie_saas,ok,200,100,A,True,True,,,,2026-12-15T00:13:00Z
+replit.com,Replit,ai,ok,200,100,A,True,True,,,,2026-12-15T00:08:48Z
+imgix.com,imgix,saas,ok,200,82,B,False,True,,,MISSING_ENTITY_SCHEMA,2026-12-15T00:07:53Z
+stytch.com,Stytch,saas,ok,200,82,B,False,True,,,MISSING_ENTITY_SCHEMA,2026-12-15T00:08:05Z
+statsig.com,Statsig,saas,ok,200,76,C,False,False,,,MISSING_ENTITY_SCHEMA|SITEMAP_STALE|LLMS_TXT_MISSING,2026-12-15T00:08:00Z
+heap.io,Heap,saas,ok,200,74,C,False,False,,,MISSING_ENTITY_SCHEMA|MISSING_TITLE|LLMS_TXT_MISSING,2026-12-15T00:08:01Z
+segment.com,Segment,saas,ok,200,78,C,False,False,,,MISSING_ENTITY_SCHEMA|MISSING_CANONICAL|LLMS_TXT_MISSING,2026-12-15T00:08:11Z
+braze.com,Braze,saas,ok,200,82,B,False,True,,,MISSING_ENTITY_SCHEMA,2026-12-15T00:08:07Z
+substack.com,Substack,saas,ok,200,82,B,False,True,,,MISSING_ENTITY_SCHEMA,2026-12-15T00:08:13Z
+paddle.com,Paddle,saas,ok,200,82,B,False,False,,,MISSING_ENTITY_SCHEMA|LLMS_TXT_MISSING,2026-12-15T00:08:14Z
+lemonsqueezy.com,Lemon Squeezy,saas,ok,200,82,B,False,False,,,MISSING_ENTITY_SCHEMA|LLMS_TXT_MISSING,2026-12-15T00:08:14Z
+deel.com,Deel,saas,ok,200,82,B,False,True,,,MISSING_ENTITY_SCHEMA,2026-12-15T00:08:19Z
+replicate.com,Replicate,ai,ok,200,80,B,False,True,,,MISSING_ENTITY_SCHEMA|MISSING_OPENGRAPH,2026-12-15T00:08:25Z
+groq.com,Groq,ai,ok,200,78,C,False,False,,,MISSING_ENTITY_SCHEMA|MISSING_CANONICAL|LLMS_TXT_MISSING,2026-12-15T00:08:24Z
+langchain.com,LangChain,ai,ok,200,82,B,False,True,,,MISSING_ENTITY_SCHEMA,2026-12-15T00:08:28Z
+udio.com,Udio,ai,ok,200,82,B,False,False,,,MISSING_ENTITY_SCHEMA|LLMS_TXT_MISSING,2026-12-15T00:08:33Z
+synthesia.io,Synthesia,ai,ok,200,82,B,False,True,,,MISSING_ENTITY_SCHEMA,2026-12-15T00:08:34Z
+assemblyai.com,AssemblyAI,ai,ok,200,82,B,False,True,,,MISSING_ENTITY_SCHEMA,2026-12-15T00:08:39Z
+trychroma.com,Chroma,ai,ok,200,78,C,False,True,,,MISSING_ENTITY_SCHEMA|MISSING_CANONICAL,2026-12-15T00:08:44Z

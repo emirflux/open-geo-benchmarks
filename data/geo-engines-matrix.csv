@@ -1,0 +1,11 @@
+tool,repo_or_url,type,primary_strength,multi_prompt_ui_dashboard,self_hosted_crawler_analytics,bot_separation_oai_vs_gptbot,zero_hallucination_jsonld_compiler,framework_patch_generators,ci_cd_github_action_gate,mcp_server,citation_hijack_evidence,offline_extraction_cost_per_1k
+OrnitoRank,https://github.com/emirflux/ornitorank,Open Source (MIT),"Deterministic CI gate, zero-hallucination JSON-LD fixers & fast Citation Hijack",False,False,True,True,"Next.js, Shopify, WordPress, ikas",True,10 tools (stdio),True,$0.00 (local)
+Elmo,https://github.com/elmohq/elmo,Open Source (MIT),Full self-hosted multi-engine prompt & brand mention tracking dashboard,True,False,False,False,None,False,None,False,BYOK LLM API
+Ansvisor,https://github.com/ansvisor/ansvisor,Open Source (MIT),"Open-source growth dashboard combining prompt tracking, citations & audits",True,False,False,False,Recommendations only,False,None,False,BYOK LLM API
+GEOInflow,https://github.com/yaojingang/GEOInflow,Open Source (MIT),Self-hosted web & AI crawler log analytics + referral conversion tracking,False,True,True,False,None,False,None,False,$0.00 (self-hosted)
+GetCito,https://github.com/ai-search-guru/getcito-worlds-first-open-source-aio-aeo-or-geo-tool,Open Source,Next.js self-hosted starter tracker for AI search visibility,True,False,False,False,None,False,None,False,BYOK LLM API
+eGEOagents,https://github.com/mverab/eGEOagents,Open Source,Agent skill & CLI toolkit for content optimization prompts,False,False,False,False,Content drafts,False,Yes,False,BYOK LLM API
+Profound,https://www.tryprofound.com,Commercial SaaS,Turnkey enterprise AI visibility suite with large-scale prompt panels,True,False,True,False,Hosted guidance,False,No public stdio,False,Enterprise plan
+Peec AI,https://peec.ai,Commercial SaaS,Clean agency-friendly multi-engine brand visibility & share-of-voice tracking,True,False,False,False,None,False,No public stdio,False,Paid SaaS
+Otterly.AI,https://otterly.ai,Commercial SaaS,Fast onboarding SMB brand mention & link citation monitoring,True,False,False,False,None,False,No public stdio,False,Paid SaaS
+AthenaHQ,https://athenahq.ai,Commercial SaaS,Enterprise GEO workflow suite and executive reporting,True,False,False,False,Hosted guidance,False,No public stdio,False,Paid SaaS

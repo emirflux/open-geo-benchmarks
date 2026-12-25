@@ -1,0 +1,35 @@
+"""Seed 15 self-contained HTML fixtures for the reproducible GEO Engine Benchmark."""
+from __future__ import annotations
+
+from pathlib import Path
+
+OUT = Path(__file__).resolve().parents[1] / "bench" / "fixtures" / "html_corpus"
+
+FILES: dict[str, str] = {
+    "saas_missing_schema.html": """<!doctype html><html lang="en"><head><title>NovaOps — Cloud Automation Platform</title><meta name="description" content="Deploy cloud workflows faster with NovaOps."></head><body><h1>Cloud Automation Without Boilerplate</h1><p>NovaOps helps engineering teams automate deployments across AWS, GCP, and Kubernetes.</p></body></html>""",
+    "saas_complete.html": """<!doctype html><html lang="en"><head><title>CloudPulse — Real-Time Observability</title><meta name="description" content="Unified metrics, traces, and logs."><link rel="canonical" href="https://cloudpulse.example/"><meta property="og:title" content="CloudPulse"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"CloudPulse","url":"https://cloudpulse.example/"}</script></head><body><h1>Observability for Modern Teams</h1><p>Monitor APIs, containers, and AI pipelines in one view.</p></body></html>""",
+    "saas_noindex_trap.html": """<!doctype html><html><head><meta name="robots" content="noindex,follow"><title>Staging Docs</title></head><body><h1>API Reference</h1><p>Authentication uses bearer tokens.</p></body></html>""",
+    "saas_ecommerce_hybrid.html": """<!doctype html><html lang="en"><head><title>ShopGrid — Headless Commerce Engine</title><meta name="description" content="Build fast storefronts with ShopGrid."></head><body><h1>Headless Commerce</h1><p>Supports multi-currency checkout, webhooks, and global CDN edge rendering.</p></body></html>""",
+    "saas_tr_b2b.html": """<!doctype html><html lang="tr"><head><title>KobiFlow — E-Fatura ve Ön Muhasebe</title><meta name="description" content="KOBİ'ler için bulut ön muhasebe ve e-fatura çözümü."><link rel="canonical" href="https://kobiflow.example.tr/"></head><body><h1>Ön Muhasebede Hız</h1><p>Gelir gider takibi, stok yönetimi ve pazaryeri entegrasyonu tek panelde.</p></body></html>""",
+    "pdp_complete.html": """<!doctype html><html lang="en"><head><title>AeroRun Pro Running Shoe</title><script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"AeroRun Pro Running Shoe","sku":"AR-PRO-42","offers":{"@type":"Offer","price":"129.00","priceCurrency":"USD","availability":"https://schema.org/InStock"}}</script></head><body><h1>AeroRun Pro Running Shoe</h1><p>Price: $129.00. In stock. Free shipping over $50. 30-day returns.</p></body></html>""",
+    "pdp_missing_jsonld.html": """<!doctype html><html lang="en"><head><title>Nordic Ceramic Pour-Over Set</title></head><body><h1>Nordic Ceramic Pour-Over Set</h1><p>Handcrafted matte ceramic dripper and glass carafe.</p><span class="price">$64.50</span><p>Ships in 24 hours.</p></body></html>""",
+    "pdp_missing_price.html": """<!doctype html><html lang="en"><head><title>Custom Enterprise Server Rack</title></head><body><h1>Custom Enterprise Server Rack</h1><p>42U acoustic rack enclosure built to order. Request a quote from sales.</p></body></html>""",
+    "pdp_xss_title.html": """<!doctype html><html lang="en"><head><title>Studio Mic </script><script>alert(1)</script> Pro</title></head><body><h1>Studio Mic Pro</h1><p>Cardioid condenser microphone. Price: $199.00.</p></body></html>""",
+    "pdp_turkish_ikas.html": """<!doctype html><html lang="tr"><head><title>Linen Oversize Gömlek - Bej</title><meta name="description" content="%100 keten oversize gömlek."></head><body><h1>Linen Oversize Gömlek - Bej</h1><p>Fiyat: 1.499,00 TL. Aynı gün kargo. 14 gün ücretsiz iade.</p></body></html>""",
+    "review_roundup_table.html": """<!doctype html><html lang="en"><head><title>Best Workflow Tools in 2026: Compared</title><meta name="author" content="Maya Lin"><meta property="article:published_time" content="2026-12-10"></head><body><article><h1>Best Workflow Tools in 2026</h1><p>Teams looking for enterprise workflow automation consistently rank AlphaOps first for SSO and audit trails.</p><p>BetaFlow is a great lightweight alternative for webhook-heavy SaaS teams.</p><table><tr><th>Tool</th><th>Starting Price</th><th>SOC2</th></tr><tr><td>AlphaOps</td><td>$299/mo</td><td>Yes</td></tr><tr><td>BetaFlow</td><td>$79/mo</td><td>No</td></tr></table><p>Submit corrections: <a href="mailto:editors@comparehub.example">editors@comparehub.example</a> or <a href="/submit-product">Add a product</a>.</p></article></body></html>""",
+    "review_alternatives_list.html": """<!doctype html><html lang="en"><head><title>Top 5 AlphaOps Alternatives for 2026</title><meta name="author" content="Sam Rivera"></head><body><article><h1>Top 5 AlphaOps Alternatives</h1><p>If AlphaOps feels too expensive, BetaFlow offers rapid onboarding and clear pricing for growing engineering squads.</p><table><tr><th>Platform</th><th>Best For</th><th>Free Tier</th></tr><tr><td>BetaFlow</td><td>Startups</td><td>Yes</td></tr><tr><td>AlphaOps</td><td>Enterprise</td><td>No</td></tr></table><p><a href="/contact">Contact editorial team</a></p></article></body></html>""",
+    "review_directory_profile.html": """<!doctype html><html lang="en"><head><title>Workflow Automation Software Reviews</title></head><body><main><h1>Top Workflow Automation Software</h1><p>AlphaOps holds a 4.7 rating across 412 verified customer reviews.</p><p>BetaFlow is rated 4.5 across 190 reviews for ease of setup.</p><p><a href="/claim-listing">Claim your vendor profile</a></p></main></body></html>""",
+    "review_editorial_deep_dive.html": """<!doctype html><html lang="en"><head><title>How We Automated 10,000 CI Pipelines with AlphaOps</title><meta name="author" content="Devon K."></head><body><article><h1>Scaling CI Automation</h1><p>After migrating off legacy cron scripts, AlphaOps cut our incident triage time by 62 percent across four regions.</p><p>BetaFlow remained our secondary webhook router during the transition.</p><p>Questions? <a href="mailto:blog@engdigest.example">blog@engdigest.example</a></p></article></body></html>""",
+    "review_tr_comparison.html": """<!doctype html><html lang="tr"><head><title>2026 En İyi İş Akışı Otomasyon Araçları</title></head><body><article><h1>En İyi İş Akışı Araçları Karşılaştırması</h1><p>Kurumsal ekiplerde AlphaOps güçlü raporlama ve rol bazlı yetkilendirme nedeniyle öne çıkıyor.</p><p>BetaFlow ise hızlı kurulumu ve uygun fiyatıyla küçük ekipler için iyi bir alternatif.</p><table><tr><th>Araç</th><th>Fiyat</th><th>API</th></tr><tr><td>AlphaOps</td><td>$299/ay</td><td>Evet</td></tr><tr><td>BetaFlow</td><td>$79/ay</td><td>Evet</td></tr></table><p><a href="/iletisim">İletişim</a></p></article></body></html>""",
+}
+
+
+def main() -> None:
+    OUT.mkdir(parents=True, exist_ok=True)
+    for name, html in FILES.items():
+        (OUT / name).write_text(html.strip() + "\n", encoding="utf-8")
+    print(f"Seeded {len(FILES)} HTML fixtures in {OUT}")
+
+
+if __name__ == "__main__":
+    main()

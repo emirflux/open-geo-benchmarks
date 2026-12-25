@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="782" viewBox="0 0 960 782" role="img">
+  <rect width="960" height="782" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Roboto, sans-serif">
+    <text x="32" y="42" font-size="22" font-weight="700" fill="#0f172a">Global SaaS, AI &amp; GEO Brands — AI Readiness Scores (Dec 2026)</text>
+    <text x="32" y="66" font-size="13" fill="#64748b">Live ethical OrnitoBot/1.0 crawl (n=10,344 audited · 4,573 HTTP 200 reachable). Showing notable gaps vs. leaders.</text>
+    <text x="246" y="120" font-size="12" text-anchor="end" fill="#334155">Vimeo (vimeo.com)</text>
+    <rect x="260" y="108" width="500" height="16" rx="4" fill="#e2e8f0"/>
+    <rect x="260" y="108" width="180" height="16" rx="4" fill="#dc2626"/>
+    <text x="772" y="120" font-size="11.5" font-weight="700" fill="#dc2626">36</text>
+    <text x="806" y="120" font-size="10.5" fill="#64748b">No JSON-LD · No llms.txt</text>
+    <text x="246" y="148" font-size="12" text-anchor="end" fill="#334155">Databricks (databricks.com)</text>
+    <rect x="260" y="136" width="500" height="16" rx="4" fill="#e2e8f0"/>
+    <rect x="260" y="136" width="350" height="16" rx="4" fill="#dc2626"/>
+    <text x="772" y="148" font-size="11.5" font-weight="700" fill="#dc2626">70</text>
+    <text x="806" y="148" font-size="10.5" fill="#64748b">No JSON-LD</text>
+    <text x="246" y="176" font-size="12" text-anchor="end" fill="#334155">PostHog (posthog.com)</text>
+    <rect x="260" y="164" width="500" height="16" rx="4" fill="#e2e8f0"/>
+    <rect x="260" y="164" width="350" height="16" rx="4" fill="#dc2626"/>
+    <text x="772" y="176" font-size="11.5" font-weight="700" fill="#dc2626">70</text>
+    <text x="806" y="176" font-size="10.5" fill="#64748b">No JSON-LD</text>
+    <text x="246" y="204" font-size="12" text-anchor="end" fill="#334155">Clearscope (clearscope.io)</text>
+    <rect x="260" y="192" width="500" height="16" rx="4" fill="#e2e8f0"/>
+    <rect x="260" y="192" width="390" height="16" rx="4" fill="#d97706"/>
+    <text x="772" y="204" font-size="11.5" font-weight="700" fill="#d97706">78</text>
+    <text x="806" y="204" font-size="10.5" fill="#64748b">No JSON-LD · No llms.txt</text>
+    <text x="246" y="232" font-size="12" text-anchor="end" fill="#334155">Scrunch AI (scrunchai.com)</text>
+    <rect x="260" y="220" width="500" height="16" rx="4" fill="#e2e8f0"/>
+    <rect x="260" y="220" width="390" height="16" rx="4" fill="#d97706"/>
+    <text x="772" y="232" font-size="11.5" font-weight="700" fill="#d97706">78</text>
+    <text x="806" y="232" font-size="10.5" fill="#64748b">No JSON-LD</text>
+    <text x="246" y="260" font-size="12" text-anchor="end" fill="#334155">Airtable (airtable.com)</text>
+    <rect x="260" y="248" width="500" height="16" rx="4" fill="#e2e8f0"/>
+    <rect x="260" y="248" width="410" height="16" rx="4" fill="#d97706"/>
+    <text x="772" y="260" font-size="11.5" font-weight="700" fill="#d97706">82</text>
+    <text x="806" y="260" font-size="10.5" fill="#64748b">No JSON-LD · No llms.txt</text>
+    <text x="246" y="288" font-size="12" text-anchor="end" fill="#334155">AthenaHQ (athenahq.ai)</text>
+    <rect x="260" y="276" width="500" height="16" rx="4" fill="#e2e8f0"/>
+    <rect x="260" y="276" width="410" height="16" rx="4" fill="#d97706"/>
+    <text x="772" y="288" font-size="11.5" font-weight="700" fill="#d97706">82</text>
+    <text x="806" y="288" font-size="10.5" fill="#64748b">No JSON-LD</text>
+    <text x="246" y="316" font-size="12" text-anchor="end" fill="#334155">ClickUp (clickup.com)</text>
+    <rect x="260" y="304" width="500" height="16" rx="4" fill="#e2e8f0"/>
+    <rect x="260" y="304" width="410" height="16" rx="4" fill="#d97706"/>
+    <text x="772" y="316" font-size="11.5" font-weight="700" fill="#d97706">82</text>
+    <text x="806" y="316" font-size="10.5" fill="#64748b">No JSON-LD</text>
+    <text x="246" y="344" font-size="12" text-anchor="end" fill="#334155">Framer (framer.com)</text>
+    <rect x="260" y="332" width="500" height="16" rx="4" fill="#e2e8f0"/>
+    <rect x="260" y="332" width="410" height="16" rx="4" fill="#d97706"/>
+    <text x="772" y="344" font-size="11.5" font-weight="700" fill="#d97706">82</text>
+    <text x="806" y="344" font-size="10.5" fill="#64748b">No JSON-LD</text>
+    <text x="246" y="372" font-size="12" text-anchor="end" fill="#334155">GitHub (github.com)</text>
+    <rect x="260" y="360" width="500" height="16" rx="4" fill="#e2e8f0"/>
+    <rect x="260" y="360" width="410" height="16" rx="4" fill="#d97706"/>
+    <text x="772" y="372" font-size="11.5" font-weight="700" fill="#d97706">82</text>
+    <text x="806" y="372" font-size="10.5" fill="#64748b">No JSON-LD</text>
+    <text x="246" y="400" font-size="12" text-anchor="end" fill="#334155">Linear (linear.app)</text>
+    <rect x="260" y="388" width="500" height="16" rx="4" fill="#e2e8f0"/>
+    <rect x="260" y="388" width="410" height="16" rx="4" fill="#d97706"/>
+    <text x="772" y="400" font-size="11.5" font-weight="700" fill="#d97706">82</text>
+    <text x="806" y="400" font-size="10.5" fill="#64748b">No JSON-LD</text>
+    <text x="246" y="428" font-size="12" text-anchor="end" fill="#334155">Miro (miro.com)</text>
+    <rect x="260" y="416" width="500" height="16" rx="4" fill="#e2e8f0"/>
+    <rect x="260" y="416" width="410" height="16" rx="4" fill="#d97706"/>
+    <text x="772" y="428" font-size="11.5" font-weight="700" fill="#d97706">82</text>
+    <text x="806" y="428" font-size="10.5" fill="#64748b">No JSON-LD · No llms.txt</text>
+    <text x="246" y="456" font-size="12" text-anchor="end" fill="#334155">SE Ranking (seranking.com)</text>
+    <rect x="260" y="444" width="500" height="16" rx="4" fill="#e2e8f0"/>
+    <rect x="260" y="444" width="410" height="16" rx="4" fill="#d97706"/>
+    <text x="772" y="456" font-size="11.5" font-weight="700" fill="#d97706">82</text>
+    <text x="806" y="456" font-size="10.5" fill="#64748b">No JSON-LD · No llms.txt</text>
+    <text x="246" y="484" font-size="12" text-anchor="end" fill="#334155">BrightEdge (brightedge.com)</text>
+    <rect x="260" y="472" width="500" height="16" rx="4" fill="#e2e8f0"/>
+    <rect x="260" y="472" width="490" height="16" rx="4" fill="#059669"/>
+    <text x="772" y="484" font-size="11.5" font-weight="700" fill="#059669">98</text>
+    <text x="806" y="484" font-size="10.5" fill="#64748b">Schema + llms.txt</text>
+    <text x="246" y="512" font-size="12" text-anchor="end" fill="#334155">Ahrefs (ahrefs.com)</text>
+    <rect x="260" y="500" width="500" height="16" rx="4" fill="#e2e8f0"/>
+    <rect x="260" y="500" width="500" height="16" rx="4" fill="#059669"/>
+    <text x="772" y="512" font-size="11.5" font-weight="700" fill="#059669">100</text>
+    <text x="806" y="512" font-size="10.5" fill="#64748b">No llms.txt</text>
+    <text x="246" y="540" font-size="12" text-anchor="end" fill="#334155">Otterly.AI (otterly.ai)</text>
+    <rect x="260" y="528" width="500" height="16" rx="4" fill="#e2e8f0"/>
+    <rect x="260" y="528" width="500" height="16" rx="4" fill="#059669"/>
+    <text x="772" y="540" font-size="11.5" font-weight="700" fill="#059669">100</text>
+    <text x="806" y="540" font-size="10.5" fill="#64748b">Schema + llms.txt</text>
+    <text x="246" y="568" font-size="12" text-anchor="end" fill="#334155">Peec AI (peec.ai)</text>
+    <rect x="260" y="556" width="500" height="16" rx="4" fill="#e2e8f0"/>
+    <rect x="260" y="556" width="500" height="16" rx="4" fill="#059669"/>
+    <text x="772" y="568" font-size="11.5" font-weight="700" fill="#059669">100</text>
+    <text x="806" y="568" font-size="10.5" fill="#64748b">Schema + llms.txt</text>
+    <text x="246" y="596" font-size="12" text-anchor="end" fill="#334155">Profound (tryprofound.com)</text>
+    <rect x="260" y="584" width="500" height="16" rx="4" fill="#e2e8f0"/>
+    <rect x="260" y="584" width="500" height="16" rx="4" fill="#059669"/>
+    <text x="772" y="596" font-size="11.5" font-weight="700" fill="#059669">100</text>
+    <text x="806" y="596" font-size="10.5" fill="#64748b">No llms.txt</text>
+    <text x="246" y="624" font-size="12" text-anchor="end" fill="#334155">Semrush (semrush.com)</text>
+    <rect x="260" y="612" width="500" height="16" rx="4" fill="#e2e8f0"/>
+    <rect x="260" y="612" width="500" height="16" rx="4" fill="#059669"/>
+    <text x="772" y="624" font-size="11.5" font-weight="700" fill="#059669">100</text>
+    <text x="806" y="624" font-size="10.5" fill="#64748b">Schema + llms.txt</text>
+    <text x="246" y="652" font-size="12" text-anchor="end" fill="#334155">Stripe (stripe.com)</text>
+    <rect x="260" y="640" width="500" height="16" rx="4" fill="#e2e8f0"/>
+    <rect x="260" y="640" width="500" height="16" rx="4" fill="#059669"/>
+    <text x="772" y="652" font-size="11.5" font-weight="700" fill="#059669">100</text>
+    <text x="806" y="652" font-size="10.5" fill="#64748b">Schema + llms.txt</text>
+    <text x="246" y="680" font-size="12" text-anchor="end" fill="#334155">Supabase (supabase.com)</text>
+    <rect x="260" y="668" width="500" height="16" rx="4" fill="#e2e8f0"/>
+    <rect x="260" y="668" width="500" height="16" rx="4" fill="#059669"/>
+    <text x="772" y="680" font-size="11.5" font-weight="700" fill="#059669">100</text>
+    <text x="806" y="680" font-size="10.5" fill="#64748b">Schema + llms.txt</text>
+    <text x="246" y="708" font-size="12" text-anchor="end" fill="#334155">Vercel (vercel.com)</text>
+    <rect x="260" y="696" width="500" height="16" rx="4" fill="#e2e8f0"/>
+    <rect x="260" y="696" width="500" height="16" rx="4" fill="#059669"/>
+    <text x="772" y="708" font-size="11.5" font-weight="700" fill="#059669">100</text>
+    <text x="806" y="708" font-size="10.5" fill="#64748b">Schema + llms.txt</text>
+    <text x="32" y="760" font-size="11" fill="#64748b">Full CSV/JSON: data/global-top-100.csv · Powered by OrnitoRank (ornitorank.me)</text>
+  </g>
+</svg>
