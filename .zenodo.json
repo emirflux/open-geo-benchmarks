@@ -1,0 +1,35 @@
+{
+  "title": "Open GEO Benchmarks: Reproducible GEO Engine Comparison & 10,344-Domain AI Search Index",
+  "description": "Open MIT dataset combining a reproducible 5-test comparison matrix of 10 open-source and commercial GEO/AEO tools with empirical AI Search technical readiness measurements across 10,344 global domains (4,573 HTTP 200 reachable).",
+  "upload_type": "dataset",
+  "version": "2026.12.25",
+  "publication_date": "2026-12-25",
+  "creators": [
+    {
+      "name": "OrnitoRank (emirflux)",
+      "affiliation": "OrnitoRank"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "geo",
+    "aeo",
+    "ai-search",
+    "json-ld",
+    "llms-txt",
+    "benchmark",
+    "dataset"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://emirflux.github.io/open-geo-benchmarks/",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://ornitorank.me/observatory",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
