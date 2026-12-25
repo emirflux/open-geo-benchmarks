@@ -1,4 +1,4 @@
-[English](README.md) · **简体中文**
+[English](README.md) · **简体中文** · [交互式看板 (Pages)](https://emirflux.github.io/open-geo-benchmarks/)
 
 # Open GEO Benchmarks (`v2026.12.25`)
 

@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Open GEO Benchmarks — Reproducible GEO Engine Matrix &amp; 10,344-Domain Index</title>
+  <meta name="description" content="Open MIT benchmark comparing 10 GEO/AEO tools side-by-side plus empirical AI search readiness stats across 10,344 global domains (4,573 HTTP 200 reachable)." />
+  <link rel="canonical" href="https://emirflux.github.io/open-geo-benchmarks/" />
+  <meta property="og:title" content="Open GEO Benchmarks (MIT Dataset · 10,344 Domains)" />
+  <meta property="og:description" content="53.1% of reachable audited websites lack verified Entity JSON-LD. Explore the GEO Engine Comparison matrix and Top 100 Global Brand Index." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://emirflux.github.io/open-geo-benchmarks/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "Open GEO Benchmarks (2026.12.25)",
+    "description": "Reproducible 5-test GEO Engine Benchmark and empirical AI Search readiness index across 10,344 audited global domains (4,573 HTTP 200 reachable).",
+    "url": "https://emirflux.github.io/open-geo-benchmarks/",
+    "sameAs": "https://github.com/emirflux/open-geo-benchmarks",
+    "license": "https://opensource.org/licenses/MIT",
+    "version": "2026.12.25",
+    "dateModified": "2026-12-25",
+    "creator": {
+      "@type": "Organization",
+      "name": "OrnitoRank",
+      "url": "https://ornitorank.me"
+    },
+    "distribution": [
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "application/json",
+        "contentUrl": "https://raw.githubusercontent.com/emirflux/open-geo-benchmarks/main/data/geo-engines-matrix.json"
+      },
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "application/json",
+        "contentUrl": "https://raw.githubusercontent.com/emirflux/open-geo-benchmarks/main/data/global-top-100.json"
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #fafafe; --surface: #fff; --ink: #0f0d24; --muted: #5a5772; --border: #e4e2f0;
+      --accent: #6d38f5; --accent-soft: #f0ecfe; --ok: #047857; --ok-bg: #ecfdf5; --warn: #b45309; --warn-bg: #fffbeb;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 28px 20px 64px; }
+    header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 16px; padding-bottom: 24px; border-bottom: 1px solid var(--border); }
+    .badge { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; background: var(--accent-soft); color: var(--accent); padding: 4px 10px; border-radius: 999px; }
+    h1 { margin: 10px 0 6px; font-size: clamp(24px, 3vw, 34px); letter-spacing: -0.02em; }
+    h2 { margin: 32px 0 12px; font-size: 20px; letter-spacing: -0.01em; }
+    .sub { margin: 0; color: var(--muted); max-width: 720px; font-size: 15px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn { display: inline-flex; align-items: center; padding: 10px 16px; border-radius: 999px; font-size: 13px; font-weight: 600; text-decoration: none; border: 1px solid var(--border); background: var(--surface); color: var(--ink); }
+    .btn-primary { background: var(--ink); color: #fff; border-color: var(--ink); }
+    .btn-primary:hover { background: var(--accent); border-color: var(--accent); }
+    .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin: 22px 0; }
+    .kpi { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 16px; }
+    .kpi .val { font-size: 26px; font-weight: 800; letter-spacing: -0.02em; }
+    .kpi .lbl { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; align-items: center; }
+    input { padding: 8px 12px; border-radius: 10px; border: 1px solid var(--border); font-size: 13px; min-width: 240px; }
+    .table-wrap { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; min-width: 760px; }
+    th, td { padding: 10px 14px; text-align: left; border-bottom: 1px solid var(--border); font-size: 13px; }
+    th { font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); background: #f8f7fc; }
+    tr:last-child td { border-bottom: 0; }
+    .tag { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; }
+    .yes { background: var(--ok-bg); color: var(--ok); }
+    .no { background: #f3f2f8; color: #6e6a85; }
+    .warn { background: var(--warn-bg); color: var(--warn); }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; }
+    a.tlink { color: var(--ink); font-weight: 700; text-decoration: none; }
+    a.tlink:hover { color: var(--accent); text-decoration: underline; }
+    footer { margin-top: 32px; padding-top: 18px; border-top: 1px solid var(--border); font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <span class="badge">MIT Open Benchmark · v2026.12.25</span>
+        <h1>Open GEO Benchmarks</h1>
+        <p class="sub">
+          Reproducible 5-test GEO Engine Comparison matrix + empirical AI Search readiness index across
+          <strong>10,344 audited global domains</strong> (4,573 HTTP 200 reachable).
+        </p>
+      </div>
+      <div class="cta-row">
+        <a class="btn" href="https://github.com/emirflux/open-geo-benchmarks">GitHub Repo (CSV/JSON)</a>
+        <a class="btn btn-primary" href="https://ornitorank.me/observatory?utm_source=github_pages&utm_medium=open_geo_benchmarks">Open Live Observatory &amp; API →</a>
+      </div>
+    </header>
+
+    <section class="kpis">
+      <div class="kpi"><div class="val">10,344</div><div class="lbl">Global domains audited</div></div>
+      <div class="kpi"><div class="val">4,573</div><div class="lbl">HTTP 200 reachable cohort</div></div>
+      <div class="kpi"><div class="val">53.1%</div><div class="lbl">Reachable sites lacking Entity JSON-LD</div></div>
+      <div class="kpi"><div class="val">3.4 ms</div><div class="lbl">Median extraction latency (<span class="mono">webxtract</span>)</div></div>
+      <div class="kpi"><div class="val">20 / 20</div><div class="lbl">Bot separation test cases passed</div></div>
+    </section>
+
+    <h2>1. GEO Engines &amp; Tools Capability Matrix</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Tool</th>
+            <th>Type</th>
+            <th>Prompt UI</th>
+            <th>Crawler Logs</th>
+            <th>Bot Separation</th>
+            <th>Zero-Halluc. JSON-LD</th>
+            <th>CI Gate</th>
+            <th>MCP Server</th>
+            <th>Citation Hijack</th>
+          </tr>
+        </thead>
+        <tbody id="engines"><tr><td colspan="9">Loading engine matrix...</td></tr></tbody>
+      </table>
+    </div>
+
+    <h2>2. Sector Cohort Breakdown (10,344 Domains)</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Cohort</th>
+            <th>Total Audited</th>
+            <th>HTTP 200 Reachable</th>
+            <th>Mean Score</th>
+            <th>Entity JSON-LD %</th>
+            <th>/llms.txt %</th>
+            <th>Search Bots Blocked %</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Agency</strong></td><td class="mono">55</td><td class="mono">37</td><td class="mono">95.5</td><td class="mono">81.1%</td><td class="mono">59.5%</td><td class="mono">0.0%</td></tr>
+          <tr><td><strong>AI Labs</strong></td><td class="mono">93</td><td class="mono">78</td><td class="mono">95.2</td><td class="mono">75.6%</td><td class="mono">67.9%</td><td class="mono">0.0%</td></tr>
+          <tr><td><strong>GEO Tools</strong></td><td class="mono">22</td><td class="mono">19</td><td class="mono">93.6</td><td class="mono">73.7%</td><td class="mono">68.4%</td><td class="mono">0.0%</td></tr>
+          <tr><td><strong>Indie SaaS</strong></td><td class="mono">78</td><td class="mono">72</td><td class="mono">93.2</td><td class="mono">68.1%</td><td class="mono">66.7%</td><td class="mono">0.0%</td></tr>
+          <tr><td><strong>B2B SaaS</strong></td><td class="mono">158</td><td class="mono">150</td><td class="mono">92.7</td><td class="mono">67.3%</td><td class="mono">74.7%</td><td class="mono">0.0%</td></tr>
+          <tr><td><strong>E-Commerce</strong></td><td class="mono">139</td><td class="mono">109</td><td class="mono">92.2</td><td class="mono">69.7%</td><td class="mono">75.2%</td><td class="mono">0.0%</td></tr>
+          <tr><td><strong>Global Web</strong></td><td class="mono">9,799</td><td class="mono">4,108</td><td class="mono">83.7</td><td class="mono">44.2%</td><td class="mono">18.8%</td><td class="mono">6.4%</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>3. Global Top 100 Brands Explorer</h2>
+    <div class="controls">
+      <input id="brandSearch" type="search" placeholder="Filter by brand, domain, or cohort..." aria-label="Filter brands" />
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Brand</th>
+            <th>Domain</th>
+            <th>Cohort</th>
+            <th>Score</th>
+            <th>Entity JSON-LD</th>
+            <th>/llms.txt</th>
+            <th>Top Finding</th>
+          </tr>
+        </thead>
+        <tbody id="brands"><tr><td colspan="7">Loading Top 100 brands...</td></tr></tbody>
+      </table>
+    </div>
+
+    <footer>
+      <div>Open Data API (No Auth · CORS *): <a href="https://ornitorank.me/api/public/benchmark">/api/public/benchmark</a> · <a href="https://github.com/emirflux/open-geo-benchmarks/blob/main/CITATION.cff">Cite (CFF)</a></div>
+      <div>Part of <a href="https://ornitorank.me?utm_source=github_pages&utm_medium=open_geo_footer">OrnitoRank</a> · <a href="https://emirflux.github.io/coding-agent-sdk-bench/">coding-agent-sdk-bench</a> · <a href="https://github.com/emirflux/slimdom">slimdom</a></div>
+    </footer>
+  </div>
+
+  <script>
+    const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    const yn = (v) => v ? `<span class="tag yes">Yes</span>` : `<span class="tag no">No</span>`;
+    let allBrands = [];
+
+    fetch("./geo-engines-matrix.json")
+      .then((r) => r.json())
+      .then((rows) => {
+        document.getElementById("engines").innerHTML = rows.map((e) => `
+          <tr>
+            <td><a class="tlink" href="${esc(e.repo_or_url)}" target="_blank" rel="noopener noreferrer">${esc(e.tool)}</a></td>
+            <td>${esc(e.type)}</td>
+            <td>${yn(e.multi_prompt_ui_dashboard)}</td>
+            <td>${yn(e.self_hosted_crawler_analytics)}</td>
+            <td>${yn(e.bot_separation_oai_vs_gptbot)}</td>
+            <td>${yn(e.zero_hallucination_jsonld_compiler)}</td>
+            <td>${yn(e.ci_cd_github_action_gate)}</td>
+            <td class="mono">${esc(e.mcp_server)}</td>
+            <td>${yn(e.citation_hijack_evidence)}</td>
+          </tr>
+        `).join("");
+      });
+
+    function renderBrands() {
+      const q = document.getElementById("brandSearch").value.trim().toLowerCase();
+      const filtered = allBrands.filter((b) => !q || `${b.name} ${b.domain} ${b.cohort} ${b.top_finding_codes}`.toLowerCase().includes(q));
+      document.getElementById("brands").innerHTML = filtered.map((b) => `
+        <tr>
+          <td><strong>${esc(b.name)}</strong></td>
+          <td class="mono">${esc(b.domain)}</td>
+          <td>${esc(b.cohort)}</td>
+          <td class="mono"><strong>${b.overall_score != null ? esc(b.overall_score) : "—"}</strong></td>
+          <td>${b.has_entity_schema ? '<span class="tag yes">Yes</span>' : '<span class="tag warn">Missing</span>'}</td>
+          <td>${b.has_llms_txt ? '<span class="tag yes">Yes</span>' : '<span class="tag no">No</span>'}</td>
+          <td class="mono">${esc(b.top_finding_codes || "—")}</td>
+        </tr>
+      `).join("") || `<tr><td colspan="7">No matching brands.</td></tr>`;
+    }
+
+    fetch("./global-top-100.json")
+      .then((r) => r.json())
+      .then((d) => { allBrands = d.brands || []; renderBrands(); });
+
+    document.getElementById("brandSearch").addEventListener("input", renderBrands);
+  </script>
+</body>
+</html>

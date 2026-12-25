@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Open GEO Benchmarks: Reproducible GEO Engine Comparison & 10,344-Domain AI Search Index"
+message: "If you use this benchmark dataset or tool comparison matrix in research, articles, or evaluations, please cite it as below."
+type: dataset
+authors:
+  - family-names: "OrnitoRank"
+    alias: "emirflux"
+    website: "https://ornitorank.me"
+repository-code: "https://github.com/emirflux/open-geo-benchmarks"
+url: "https://emirflux.github.io/open-geo-benchmarks/"
+license: MIT
+version: "2026.12.25"
+date-released: "2026-12-25"
+keywords:
+  - geo
+  - aeo
+  - ai-search
+  - json-ld
+  - llms-txt
+  - benchmark
+  - dataset

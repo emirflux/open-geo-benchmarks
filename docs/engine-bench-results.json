@@ -1,0 +1,93 @@
+{
+  "benchmark_version": "2026.12.25",
+  "generated_at": "2026-12-25T07:54:31.110834+00:00",
+  "runner": "ornitorank 0.2.2 + optional webxtract",
+  "reproduce_command": "python bench/run_geo_engine_bench.py",
+  "tests": {
+    "test_1_robots": {
+      "test": "bot_separation_accuracy",
+      "total_cases": 20,
+      "passed": 20,
+      "pass_rate_pct": 100.0,
+      "failures": []
+    },
+    "test_2_jsonld": {
+      "test": "zero_hallucination_jsonld_compiler",
+      "pdp_fixtures": 5,
+      "valid_jsonld": 5,
+      "xss_safe": 5,
+      "zero_hallucination_passed": 5,
+      "pass_rate_pct": 100.0
+    },
+    "test_3_latency": {
+      "test": "extraction_latency_and_cost",
+      "corpus_pages": 15,
+      "rounds": 3,
+      "backends": {
+        "webxtract": {
+          "measured": true,
+          "samples": 45,
+          "median_ms_per_page": 3.4,
+          "mean_ms_per_page": 4.743,
+          "p95_ms_per_page": 11.687,
+          "pages_per_sec_single_thread": 210.8,
+          "api_cost_per_1k_pages_usd": 0.0
+        },
+        "bs4_fallback": {
+          "measured": true,
+          "samples": 45,
+          "median_ms_per_page": 0.944,
+          "mean_ms_per_page": 1.185,
+          "p95_ms_per_page": 2.105,
+          "pages_per_sec_single_thread": 843.9,
+          "api_cost_per_1k_pages_usd": 0.0
+        },
+        "reference_headless_browser_plus_llm": {
+          "measured": false,
+          "label": "Industry reference baseline (Playwright + cloud LLM extraction)",
+          "typical_ms_per_page_range": "2000-5000 ms",
+          "typical_api_cost_per_1k_pages_usd_range": "$5.00 - $20.00"
+        }
+      }
+    },
+    "test_4_fixers": {
+      "test": "framework_fixers_actionability",
+      "frameworks_supported": 4,
+      "all_zero_hallucination": true,
+      "details": {
+        "nextjs": {
+          "files_generated": 3,
+          "zero_hallucination": true,
+          "compile_ms": 0.13
+        },
+        "shopify": {
+          "files_generated": 3,
+          "zero_hallucination": true,
+          "compile_ms": 0.03
+        },
+        "wordpress": {
+          "files_generated": 2,
+          "zero_hallucination": true,
+          "compile_ms": 0.02
+        },
+        "ikas": {
+          "files_generated": 3,
+          "zero_hallucination": true,
+          "compile_ms": 0.05
+        }
+      }
+    },
+    "test_5_hijack": {
+      "test": "citation_hijack_evidence_extraction",
+      "review_pages_tested": 5,
+      "opportunities_ranked": 5,
+      "comparison_tables_detected": 3,
+      "competitor_snippets_extracted": 4,
+      "outreach_hints_extracted": 5,
+      "extractor_backends_used": {
+        "webxtract": 5
+      },
+      "avg_extract_ms": 8.278
+    }
+  }
+}
